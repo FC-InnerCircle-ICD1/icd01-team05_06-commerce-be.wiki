@@ -1,4 +1,6 @@
 # 🚀이커머스 팀프로젝트
+
+## [🏡Home](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki)
 > 이너서클 1기
 ## 🧑🏼‍🎨공통
 - [개발 메뉴얼](#)
