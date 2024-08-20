@@ -1,6 +1,6 @@
 ### 🚀 목차
 - [ERD](#erd)
-- [ERD 엔티티 상세 설명](#📚-erd-엔티티-상세-설명)
+- [ERD 엔티티 상세 설명](#erd-엔티티-상세-설명)
   - [MEMBER](#member)
   - [ORDER](#order)
   - [ORDER_ITEM](#order_item)
