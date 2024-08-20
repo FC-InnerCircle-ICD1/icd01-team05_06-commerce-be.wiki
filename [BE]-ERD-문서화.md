@@ -11,7 +11,7 @@
   - [REVIEW](#review)
   - [PAYMENT](#payment)
 - [📚 ERD 관계 설명](#-erd-관계-설명)
-
+---
 #### ⚠️ 주요 변경사항 (24.08.19)
 - ADDRESS 엔티티 분리
 - ITEM_IMAGE 엔티티 추가
