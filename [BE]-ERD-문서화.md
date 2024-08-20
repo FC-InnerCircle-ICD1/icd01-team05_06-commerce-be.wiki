@@ -1,5 +1,5 @@
 ### 🚀 목차
-- [ERD](#erd)
+- [📚 ERD](#-erd)
 - [📚 ERD 엔티티 상세 설명](#-erd-엔티티-상세-설명)
   - [MEMBER](#member)
   - [ORDER](#order)
