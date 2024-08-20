@@ -27,6 +27,8 @@
     - streetAddress, city, state, postalCode, country 필드 추가 (회원의 기본 주소 정보)
 - ORDER 엔티티 수정
     - streetAddress, city, state, postalCode, country 필드 추가 (주문의 배송 주소 정보)
+- (추가) 주소정보 간소화
+    - streetAddress, detailAddress, postalCode 필드만 유지
 
 
 ### 📚 ERD 
@@ -41,10 +43,8 @@ erDiagram
         String name
         String phone
         String streetAddress
-        String city
-        String state
+        String detailAddress
         String postalCode
-        String country
         DateTime lastLoginDate
         DateTime deletedAt
         DateTime createdAt
@@ -55,10 +55,8 @@ erDiagram
         Long id PK
         Long memberId FK
         String streetAddress
-        String city
-        String state
+        String detailAddress
         String postalCode
-        String country
         Enum status
         DateTime createdAt
         DateTime updatedAt
@@ -141,10 +139,8 @@ erDiagram
 | name | String | 회원 이름 |
 | phone | String | 전화번호 |
 | streetAddress | String | 도로명 주소 |
-| city | String | 도시 |
-| state | String | 주/도 |
+| detailAddress | String | 상세 주소 (아파트 동호수 등) |
 | postalCode | String | 우편번호 |
-| country | String | 국가 |
 | lastLoginDate | DateTime | 마지막 로그인 일시 |
 | deletedAt | DateTime | 계정 삭제 시각 (null이면 활성 상태) |
 | createdAt | DateTime | 계정 생성 시각 |
@@ -158,10 +154,8 @@ erDiagram
 | id | Long (PK) | 주문 고유 식별자 |
 | memberId | Long (FK) | 주문한 회원의 ID |
 | streetAddress | String | 배송 받을 도로명 주소 |
-| city | String | 배송 받을 도시 |
-| state | String | 배송 받을 주/도 |
+| detailAddress | String | 배송 받을 상세 주소 |
 | postalCode | String | 배송 받을 우편번호 |
-| country | String | 배송 받을 국가 |
 | status | Enum | 주문 상태 (예: 결제완료, 배송중, 배송완료 등) |
 | createdAt | DateTime | 주문 생성 시각 |
 | updatedAt | DateTime | 주문 정보 수정 시각 |
