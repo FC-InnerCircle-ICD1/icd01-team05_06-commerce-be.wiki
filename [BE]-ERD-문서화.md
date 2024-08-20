@@ -1,4 +1,18 @@
-### ⚠️ 주요 변경사항 (24.08.19)
+### 🚀 목차
+- [ERD](#erd)
+- [ERD 엔티티 상세 설명](#erd-엔티티-상세-설명)
+  - [MEMBER](#member)
+  - [ORDER](#order)
+  - [ORDER_ITEM](#order_item)
+  - [ITEM](#item)
+  - [ITEM_IMAGE](#item_image)
+  - [CATEGORY](#category)
+  - [ITEM_CATEGORY](#item_category)
+  - [REVIEW](#review)
+  - [PAYMENT](#payment)
+- [ERD 관계 설명](#erd-관계-설명)
+
+#### ⚠️ 주요 변경사항 (24.08.19)
 - ADDRESS 엔티티 분리
 - ITEM_IMAGE 엔티티 추가
 - ITEM_CATEGORY 중간 테이블 추가
@@ -6,6 +20,14 @@
 - ORDER_ITEM에 priceAtPurchase 필드 추가
 - REVIEW에 memberId 필드 추가
 - PAYMENT에 status 필드 추가
+
+#### ⚠️ 주요 변경사항 (24.08.20)
+- ADDRESS 엔티티 삭제
+- MEMBER 엔티티 수정 
+    - streetAddress, city, state, postalCode, country 필드 추가 (회원의 기본 주소 정보)
+- ORDER 엔티티 수정
+    - streetAddress, city, state, postalCode, country 필드 추가 (주문의 배송 주소 정보)
+
 
 ### 📚 ERD 
 > 이커머스 서비스, 관리자 공통 사용
@@ -18,22 +40,13 @@ erDiagram
         String password
         String name
         String phone
-        DateTime lastLoginDate
-        DateTime deletedAt
-        DateTime createdAt
-        DateTime updatedAt
-    }
-    ADDRESS ||--o{ MEMBER : has
-    ADDRESS ||--o{ ORDER : uses
-    ADDRESS {
-        Long id PK
-        Long memberId FK
         String streetAddress
         String city
         String state
         String postalCode
         String country
-        Boolean isDefault
+        DateTime lastLoginDate
+        DateTime deletedAt
         DateTime createdAt
         DateTime updatedAt
     }
@@ -41,7 +54,11 @@ erDiagram
     ORDER {
         Long id PK
         Long memberId FK
-        Long addressId FK
+        String streetAddress
+        String city
+        String state
+        String postalCode
+        String country
         Enum status
         DateTime createdAt
         DateTime updatedAt
@@ -123,26 +140,15 @@ erDiagram
 | password | String | 암호화된 비밀번호 |
 | name | String | 회원 이름 |
 | phone | String | 전화번호 |
-| lastLoginDate | DateTime | 마지막 로그인 일시 |
-| deletedAt | DateTime | 계정 삭제 시각 (null이면 활성 상태) |
-| createdAt | DateTime | 계정 생성 시각 |
-| updatedAt | DateTime | 정보 수정 시각 |
-
-#### `ADDRESS`
-주소 정보를 저장하는 테이블입니다. MEMBER와 ORDER에서 재사용
-
-| 필드 | 타입 | 설명 |
-|------|------|------|
-| id | Long (PK) | 주소 고유 식별자 |
-| memberId | Long (FK) | 연관된 회원의 ID |
 | streetAddress | String | 도로명 주소 |
 | city | String | 도시 |
 | state | String | 주/도 |
 | postalCode | String | 우편번호 |
 | country | String | 국가 |
-| isDefault | Boolean | 기본 주소 여부 |
-| createdAt | DateTime | 주소 정보 생성 시각 |
-| updatedAt | DateTime | 주소 정보 수정 시각 |
+| lastLoginDate | DateTime | 마지막 로그인 일시 |
+| deletedAt | DateTime | 계정 삭제 시각 (null이면 활성 상태) |
+| createdAt | DateTime | 계정 생성 시각 |
+| updatedAt | DateTime | 정보 수정 시각 |
 
 #### `ORDER`
 주문 정보를 저장하는 테이블
@@ -151,7 +157,11 @@ erDiagram
 |------|------|------|
 | id | Long (PK) | 주문 고유 식별자 |
 | memberId | Long (FK) | 주문한 회원의 ID |
-| addressId | Long (FK) | 배송 주소의 ID |
+| streetAddress | String | 배송 받을 도로명 주소 |
+| city | String | 배송 받을 도시 |
+| state | String | 배송 받을 주/도 |
+| postalCode | String | 배송 받을 우편번호 |
+| country | String | 배송 받을 국가 |
 | status | Enum | 주문 상태 (예: 결제완료, 배송중, 배송완료 등) |
 | createdAt | DateTime | 주문 생성 시각 |
 | updatedAt | DateTime | 주문 정보 수정 시각 |
@@ -241,3 +251,17 @@ ITEM과 CATEGORY 간의 다대다 관계를 표현하는 중간 테이블
 | status | Enum | 결제 상태 (예: 대기중, 완료, 실패, 환불 등) |
 | createdAt | DateTime | 결제 생성 시각 |
 | updatedAt | DateTime | 결제 정보 수정 시각 |
+
+### 📚 ERD 관계 설명
+| 엔티티 1 | 관계 | 엔티티 2 | 설명 |
+|----------|------|----------|------|
+| MEMBER | 1:N | ORDER | 한 회원은 여러 주문을 할 수 있음 |
+| ORDER | 1:N | ORDER_ITEM | 하나의 주문은 여러 주문 항목을 포함할 수 있음 |
+| ITEM | 1:N | ORDER_ITEM | 하나의 상품은 여러 주문 항목에 포함될 수 있음 |
+| ITEM | 1:N | ITEM_IMAGE | 하나의 상품은 여러 이미지를 가질 수 있음 |
+| ITEM | M:N | CATEGORY | 하나의 상품은 여러 카테고리에 속할 수 있고, 하나의 카테고리는 여러 상품을 포함할 수 있음 (ITEM_CATEGORY 중간 테이블 사용) |
+| CATEGORY | 1:N | CATEGORY | 카테고리는 계층 구조를 가질 수 있음 (자기 참조) |
+| ORDER_ITEM | 1:1 | REVIEW | 하나의 주문 항목에 대해 하나의 리뷰를 작성할 수 있음 |
+| MEMBER | 1:N | REVIEW | 한 회원은 여러 리뷰를 작성할 수 있음 |
+| ORDER | 1:1 | PAYMENT | 하나의 주문에 대해 하나의 결제 정보가 존재함 |
+
