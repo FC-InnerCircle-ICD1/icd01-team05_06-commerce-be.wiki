@@ -2,6 +2,6 @@
 > 이너서클 1기
 ## [🏡Home](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki)
 ## 🧑🏼‍🎨공통
-- [개발 메뉴얼](#)
+- [개발 메뉴얼](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%EC%9E%91%EC%97%85-%EB%A9%94%EB%89%B4%EC%96%BC)
 ## 🧑🏻‍💻백엔드
 - [ERD 문서화](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5BBE%5D-ERD-%EB%AC%B8%EC%84%9C%ED%99%94)
