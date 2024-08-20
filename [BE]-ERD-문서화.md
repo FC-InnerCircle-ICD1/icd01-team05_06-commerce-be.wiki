@@ -1,6 +1,6 @@
 ### 🚀 목차
 - [ERD](#erd)
-- [ERD 엔티티 상세 설명](#erd-엔티티-상세-설명)
+- [📚 ERD 엔티티 상세 설명](#-erd-엔티티-상세-설명)
   - [MEMBER](#member)
   - [ORDER](#order)
   - [ORDER_ITEM](#order_item)
@@ -10,7 +10,7 @@
   - [ITEM_CATEGORY](#item_category)
   - [REVIEW](#review)
   - [PAYMENT](#payment)
-- [ERD 관계 설명](#erd-관계-설명)
+- [📚 ERD 관계 설명](#-erd-관계-설명)
 
 #### ⚠️ 주요 변경사항 (24.08.19)
 - ADDRESS 엔티티 분리
