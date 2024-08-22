@@ -8,4 +8,4 @@
 - [프로젝트 구조(멀티모듈)](#)
 
 ## 👨🏻‍🏫멘토링 일지
-- [24-08-22](#)
+- [24-08-22](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5B%EB%A9%98%ED%86%A0%EB%A7%81%5D-24%E2%80%9008%E2%80%9022)
