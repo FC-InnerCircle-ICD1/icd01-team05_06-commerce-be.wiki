@@ -5,7 +5,6 @@
 |  [`팀장` 이호준](https://github.com/psh10066)|  [이재훈](https://github.com/hun-cloud)  |  [장현호](https://github.com/hyunolike)  | 
 | :----------: |  :--------:  |  :--------:  |  
 | <img src="https://avatars.githubusercontent.com/psh10066" width=100px alt="이호준"/>| <img src="https://avatars.githubusercontent.com/hun-cloud" width=100px alt="이재훈"/>  | <img src="https://avatars.githubusercontent.com/hyunolike" width=100px alt="장현호"/> |
-|🚚 커머스 서비스 서버개발|🚚 커머스 서비스 서버개발|🚛 커머스 관리자 서버개발|
 |<a href="https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/commits/main?author=psh10066" title="Code">작업 내용 💻</a>|<a href="https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/commits/main?author=hun-cloud" title="Code">작업 내용 💻</a>|<a href="https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/commits/main?author=hyunolike" title="Code">작업 내용 💻</a>|
 
 ## 프로젝트 기술스택 💡
