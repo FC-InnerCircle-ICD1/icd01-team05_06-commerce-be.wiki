@@ -10,4 +10,4 @@
 ## 👨🏻‍🏫멘토링 일지
 - [24-08-22](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5B%EB%A9%98%ED%86%A0%EB%A7%81%5D-24%E2%80%9008%E2%80%9022)
 - [24-08-27](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5B%EB%A9%98%ED%86%A0%EB%A7%81%5D-24%E2%80%9008%E2%80%9027)
-- [24-09-03](#)
+- [24-09-03](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5B%EB%A9%98%ED%86%A0%EB%A7%81%5D-24%E2%80%9009%E2%80%9003)
