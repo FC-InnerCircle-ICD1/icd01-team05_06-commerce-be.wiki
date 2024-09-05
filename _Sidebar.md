@@ -5,7 +5,7 @@
 - [개발 메뉴얼](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%EC%9E%91%EC%97%85-%EB%A9%94%EB%89%B4%EC%96%BC)
 ## 🧑🏻‍💻백엔드
 - [ERD 문서화 Ver.1](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5BBE%5D-ERD-%EB%AC%B8%EC%84%9C%ED%99%94)
-- [[💦작성 중 ... ]ERD 문서화 Ver.2](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5BBE%5D-ERD-%EB%AC%B8%EC%84%9C%ED%99%94)
+- [[💦작성 중 ... ]ERD 문서화 Ver.2](#)
 - [프로젝트 구조(멀티모듈)](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5BBE%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0)
 
 ## 👨🏻‍🏫멘토링 일지
