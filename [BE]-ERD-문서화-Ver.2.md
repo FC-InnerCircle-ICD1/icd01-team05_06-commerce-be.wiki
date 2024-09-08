@@ -9,6 +9,108 @@
   - [ORDER_PRODUCT](#order_product)
   - [SHOPPING_CART](#shopping_cart)
 
+---
+### 📚 ERD 
+> 이커머스 서비스, 관리자 공통 사용
+```mermaid
+erDiagram
+    CATEGORY {
+        bigint id PK
+        varchar name
+        bigint parent_id FK
+        int depth
+        datetime created_at
+        datetime updated_at
+    }
+    PRODUCT {
+        bigint id PK
+        varchar title
+        varchar author
+        text description
+        decimal price
+        decimal discounted_price
+        varchar isbn
+        int pages
+        varchar publisher
+        date publish_date
+        decimal rating
+        enum status
+        int stock_quantity
+        varchar cover_image
+        varchar preview_link
+        bigint category_id FK
+        datetime created_at
+        datetime updated_at
+        datetime deleted_at
+    }
+    MEMBER {
+        bigint id PK
+        varchar name
+        varchar email
+        varchar password
+        varchar phone
+        datetime last_login_date
+        varchar refresh_token
+        datetime created_at
+        datetime updated_at
+        datetime deleted_at
+    }
+    REVIEW {
+        bigint id PK
+        text content
+        decimal score
+        bigint member_id FK
+        bigint product_id FK
+        varchar order_item_id FK
+        datetime created_at
+        datetime updated_at
+    }
+    ORDERS {
+        bigint id PK
+        varchar order_number
+        bigint member_id FK
+        datetime order_date
+        decimal price
+        decimal discounted_price
+        enum status
+        varchar payment_method
+        varchar recipient
+        varchar postal_code
+        varchar street_address
+        varchar detail_address
+        varchar content
+        datetime created_at
+        datetime updated_at
+    }
+    ORDER_PRODUCT {
+        bigint id PK
+        bigint order_id FK
+        bigint product_id FK
+        int quantity
+        decimal price
+        decimal discounted_price
+        datetime created_at
+        datetime updated_at
+    }
+    SHOPPING_CART {
+        bigint id PK
+        bigint member_id FK
+        bigint product_id FK
+        int quantity
+        datetime created_at
+        datetime updated_at
+    }
+
+    CATEGORY ||--o{ PRODUCT : "has"
+    PRODUCT ||--o{ REVIEW : "receives"
+    MEMBER ||--o{ REVIEW : "writes"
+    MEMBER ||--o{ ORDERS : "places"
+    ORDERS ||--o{ ORDER_PRODUCT : "contains"
+    PRODUCT ||--o{ ORDER_PRODUCT : "included in"
+    MEMBER ||--o{ SHOPPING_CART : "has"
+    PRODUCT ||--o{ SHOPPING_CART : "added to"
+```
+
 ### 📚 ERD 엔티티 상세 설명
 #### CATEGORY
 
