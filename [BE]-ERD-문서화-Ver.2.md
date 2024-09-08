@@ -1,15 +1,13 @@
 ### 🚀 목차
 - [📚 ERD](#-erd)
 - [📚 ERD 엔티티 상세 설명](#-erd-엔티티-상세-설명)
-  - [MEMBER](#member)
-  - [ORDER](#order)
-  - [ORDER_ITEM](#order_item)
-  - [ITEM](#item)
-  - [ITEM_IMAGE](#item_image)
   - [CATEGORY](#category)
-  - [ITEM_CATEGORY](#item_category)
+  - [PRODUCT](#product)
+  - [MEMBER](#member)
   - [REVIEW](#review)
-  - [PAYMENT](#payment)
+  - [ORDERS](#orders)
+  - [ORDER_PRODUCT](#order_product)
+  - [SHOPPING_CART](#shopping_cart)
 
 ### 📚 ERD 엔티티 상세 설명
 #### CATEGORY
