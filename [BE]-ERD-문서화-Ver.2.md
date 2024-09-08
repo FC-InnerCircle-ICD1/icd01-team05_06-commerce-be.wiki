@@ -101,6 +101,7 @@ erDiagram
         datetime updated_at
     }
 
+    CATEGORY ||--o{ CATEGORY : "parent_of"
     CATEGORY ||--o{ PRODUCT : "has"
     PRODUCT ||--o{ REVIEW : "receives"
     MEMBER ||--o{ REVIEW : "writes"
