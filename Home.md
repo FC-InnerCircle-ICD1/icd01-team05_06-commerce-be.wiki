@@ -22,4 +22,5 @@
 ### 사용자 요청 흐름도
 ### 백엔드
 ### CI/CD
+<img width="682" alt="image" src="https://github.com/user-attachments/assets/960d1bf6-471d-4934-b5a3-4eda95e0d729">
 
