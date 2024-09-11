@@ -5,7 +5,7 @@
 - [개발 메뉴얼](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%EC%9E%91%EC%97%85-%EB%A9%94%EB%89%B4%EC%96%BC)
 - [팀 문화 지향점](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%ED%8C%80-%EB%AC%B8%ED%99%94-%EC%A7%80%ED%96%A5%EC%A0%90)
 ## 🧑🏻‍💻백엔드
-- [ERD 문서화 Ver.1](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5BBE%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0-Ver.1)
+- [ERD 문서화 Ver.1](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5BBE%5D-ERD-%EB%AC%B8%EC%84%9C%ED%99%94-Ver.1)
 - [ERD 문서화 Ver.2 &nbsp;&nbsp;&nbsp;![NEW](https://img.shields.io/badge/NEW-FF0000?style=for-the-badge&logo=microsoft-outlook&logoColor=white) ](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5BBE%5D-ERD-%EB%AC%B8%EC%84%9C%ED%99%94-Ver.2)
 - [프로젝트 구조(멀티모듈) Ver.1](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5BBE%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0-Ver.1)
 - [`업데이트 예정` 프로젝트 구조(멀티모듈) Ver.2](#)
