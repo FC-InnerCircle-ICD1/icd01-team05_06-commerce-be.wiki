@@ -1,3 +1,8 @@
+<img width="779" alt="image" src="https://github.com/user-attachments/assets/ddf08a52-1a92-40a1-99e9-df6c606b70e5">
+
+**▷  개발, 배포 (2024.08 ~ 현재)** </br>
+**▷ 📝 팀 위키페이지 |** [팀 위키페이지](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki)
+
 ## 프로젝트 소개 📝
 이너서클 1기 온라인 쇼핑몰 프로젝트 개발
 
