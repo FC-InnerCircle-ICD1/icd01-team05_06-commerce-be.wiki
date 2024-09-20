@@ -20,7 +20,10 @@
 - Docker, AWS Fargate, Github Actions?
 ## 프로젝트 아키텍쳐 🏛
 ### 사용자 요청 흐름도
+<img width="705" alt="image" src="https://github.com/user-attachments/assets/5b063aaa-1ccd-452e-93c6-ab818448ce4d">
+
 ### 백엔드
+`🚜 업데이트 예정`
 ### CI/CD
 <img width="682" alt="image" src="https://github.com/user-attachments/assets/960d1bf6-471d-4934-b5a3-4eda95e0d729">
 
