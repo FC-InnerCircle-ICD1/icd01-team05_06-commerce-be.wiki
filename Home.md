@@ -14,10 +14,12 @@
 |<a href="https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/commits/main?author=psh10066" title="Code">작업 내용 💻</a>|<a href="https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/commits/main?author=hun-cloud" title="Code">작업 내용 💻</a>|<a href="https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/commits/main?author=hyunolike" title="Code">작업 내용 💻</a>|
 
 ## 프로젝트 기술스택 💡
-### 백엔드 (최종본은 이미지 변경 예정)
-- Kotlin, Spring Boot, KotlinJDSL, JPA, Kafka?, Redis?
-### 인프라 (최종본은 이미지 변경 예정)
-- Docker, AWS Fargate, Github Actions?
+### 백엔드 
+<img width="700" alt="be stack" src="https://github.com/user-attachments/assets/d36af082-6376-4bb1-9932-1498000c42fa">
+
+### 인프라 
+<img width="700" alt="infra stack" src="https://github.com/user-attachments/assets/724f775b-5636-41ac-90d9-43ce86967f9e">
+
 ## 프로젝트 아키텍쳐 🏛
 ### 사용자 요청 흐름도
 > 📚 위키자료 <br/>
