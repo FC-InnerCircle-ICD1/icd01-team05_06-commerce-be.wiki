@@ -5,7 +5,7 @@
 - 📝 팀 위키페이지 | [팀 위키페이지](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki)
 
 ## 프로젝트 소개 📝
-이너서클 1기 온라인 쇼핑몰 프로젝트 개발
+이너서클 1기 `온라인 쇼핑몰(이너북스)` 프로젝트 개발
 
 ## 구성원 👨‍👨‍👧‍👧👩‍👦‍👦
 |  [`팀장` 이호준](https://github.com/psh10066)|  [이재훈](https://github.com/hun-cloud)  |  [장현호](https://github.com/hyunolike)  | 
