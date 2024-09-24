@@ -1,6 +1,7 @@
 # 🚚... 커머스 프로젝트
 > 이너서클 1기
 ## [🏡Home](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki)
+
 ## 🧑🏼‍🎨공통
 - [개발 메뉴얼](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%EC%9E%91%EC%97%85-%EB%A9%94%EB%89%B4%EC%96%BC)
 - [팀 문화 지향점](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%ED%8C%80-%EB%AC%B8%ED%99%94-%EC%A7%80%ED%96%A5%EC%A0%90)
@@ -22,3 +23,11 @@
 - [24-09-03](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5B%EB%A9%98%ED%86%A0%EB%A7%81%5D-24%E2%80%9009%E2%80%9003)
 - [24-09-10](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5B%EB%A9%98%ED%86%A0%EB%A7%81%5D-24%E2%80%9009%E2%80%9010)
 - [24-09-24](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5B%EB%A9%98%ED%86%A0%EB%A7%81%5D-24%E2%80%9009%E2%80%9024)
+
+---
+#### 커머스 5&6 백엔드팀 스토리
+> 이너서클 MVP 발표회 발표자: $\small{\color{#5ad7b7}@이호준}$ <br />
+> 이너서클 최종 발표회 발표자: $\small{\color{#5ad7b7}@이재훈}$
+
+- [이너서클 MVP 발표회 - 시연영상](#) 
+- [`업데이트 예정` 이너서클 최종 발표회](#)
