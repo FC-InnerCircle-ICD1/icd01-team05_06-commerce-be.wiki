@@ -29,5 +29,5 @@
 > 이너서클 MVP 발표회 발표자: $\small{\color{#5ad7b7}@이호준}$ <br />
 > [예정] 이너서클 최종 발표회 발표자: $\small{\color{#5ad7b7}@이재훈}$
 
-- [이너서클 MVP 발표회 - 시연영상](#) 
+- [이너서클 MVP 발표회 - 시연영상](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5B%EC%8A%A4%ED%86%A0%EB%A6%AC%5D-%EC%9D%B4%EB%84%88%EC%84%9C%ED%81%B4-MVP-%EB%B0%9C%ED%91%9C%ED%9A%8C-%E2%80%90-%EC%8B%9C%EC%97%B0%EC%98%81%EC%83%81) 
 - [`업데이트 예정` 이너서클 최종 발표회](#)
