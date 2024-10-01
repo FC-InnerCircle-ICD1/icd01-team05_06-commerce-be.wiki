@@ -31,5 +31,8 @@
 ### 백엔드
 `🚜 업데이트 예정`
 ### CI/CD
+> 📚 위키자료 <br/>
+> [CI/CD Ver.1](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5BBE%5D-CI-CD-Ver.1)
+
 <img width="682" alt="image" src="https://github.com/user-attachments/assets/960d1bf6-471d-4934-b5a3-4eda95e0d729">
 
