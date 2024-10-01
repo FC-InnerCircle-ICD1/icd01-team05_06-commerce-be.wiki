@@ -73,8 +73,8 @@
 |_ |_ 📁 persistence # JPA 엔티티
 |_ |_ |_ 📁 [엔티티]
 |_ |_ |_ |_ [엔티티]JpaEntity.kt # JPA 엔티티 객체
-|_ |_ |_ |_ [도메인]JpaRepository.kt # 인터페이스
-|_ |_ |_ |_ [도메인]JpaRepositoryImpl.kt # 구현체 
+|_ |_ |_ |_ [엔티티]JpaRepository.kt # 인터페이스
+|_ |_ |_ |_ [엔티티]JpaRepositoryImpl.kt # 구현체 
 |_ |_ |_ 📁 [엔티티]
 |_ |_ |_ 📁 [엔티티]
 |_ |_ |_ 📁 [...]
