@@ -1,6 +1,8 @@
 # 🚚... 커머스 프로젝트
 > 이너서클 1기
 
+<img width=400 src="https://github.com/user-attachments/assets/b7a274d3-ad19-4fb5-812c-ddd089255da5" />
+
 ## [🏡Home](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki)
 ## 🧑🏼‍🎨공통
 - [개발 메뉴얼](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%EC%9E%91%EC%97%85-%EB%A9%94%EB%89%B4%EC%96%BC)
