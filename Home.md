@@ -15,10 +15,10 @@
 
 ## 프로젝트 기술스택 💡
 ### 백엔드 
-<img width="700" alt="be stack" src="https://github.com/user-attachments/assets/d36af082-6376-4bb1-9932-1498000c42fa">
+<img width="700" alt="be stack" src="https://github.com/user-attachments/assets/9c8fe3b2-bd59-4942-a926-97e665ff5455">
 
 ### 인프라 
-<img width="700" alt="infra stack" src="https://github.com/user-attachments/assets/724f775b-5636-41ac-90d9-43ce86967f9e">
+<img width="700" alt="infra stack" src="https://github.com/user-attachments/assets/236f249b-2311-4c8b-b9f6-08883a663f3f">
 
 ## 프로젝트 아키텍쳐 🏛
 ### 사용자 요청 흐름도
