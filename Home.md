@@ -29,10 +29,11 @@
 <img width="705" alt="image" src="https://github.com/user-attachments/assets/5b063aaa-1ccd-452e-93c6-ab818448ce4d">
 
 ### 백엔드
-`🚜 업데이트 예정`
+<img width=500 src="https://github.com/user-attachments/assets/aa123c64-6ed8-4a4b-813d-8bb0f11a1887" />
+
 ### CI/CD
 > 📚 위키자료 <br/>
-> [CI/CD Ver.1](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5BBE%5D-CI-CD-Ver.1)
+> [CI/CD Ver.1](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5BBE%5D-CI-CD-Ver.1) <br/>
+> [CI/CD Ver.2](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5BBE%5D-CI-CD-Ver.2)
 
-<img width="682" alt="image" src="https://github.com/user-attachments/assets/960d1bf6-471d-4934-b5a3-4eda95e0d729">
-
+<img width=700 src="https://github.com/user-attachments/assets/8b27d1aa-1fc3-4c18-86cc-77a0cd55993d" />
