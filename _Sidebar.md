@@ -30,7 +30,7 @@
 - [24-09-03](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5B%EB%A9%98%ED%86%A0%EB%A7%81%5D-24%E2%80%9009%E2%80%9003)
 - [24-09-10](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5B%EB%A9%98%ED%86%A0%EB%A7%81%5D-24%E2%80%9009%E2%80%9010)
 - [24-09-24](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5B%EB%A9%98%ED%86%A0%EB%A7%81%5D-24%E2%80%9009%E2%80%9024)
-- [24-10-07](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5B%EB%A9%98%ED%86%A0%EB%A7%81%5D-24%E2%80%9010%E2%80%9007)
+- [24-10-08](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5B%EB%A9%98%ED%86%A0%EB%A7%81%5D-24%E2%80%9010%E2%80%9007)
 - [`업데이트 예정` 24-10-15](#)
 
 ---
