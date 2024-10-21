@@ -23,7 +23,8 @@
 ## 프로젝트 아키텍쳐 🏛
 ### 사용자 요청 흐름도
 > 📚 위키자료 <br/>
-> [사용자 요청 흐름도 Ver.1](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5BBE%5D-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%9A%94%EC%B2%AD-%ED%9D%90%EB%A6%84%EB%8F%84-Ver.1)
+> [사용자 요청 흐름도 Ver.1](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5BBE%5D-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%9A%94%EC%B2%AD-%ED%9D%90%EB%A6%84%EB%8F%84-Ver.1) <br/>
+> [사용자 요청 흐름도 Ver.2](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5BBE%5D-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%9A%94%EC%B2%AD-%ED%9D%90%EB%A6%84%EB%8F%84-Ver.2)
 
 <img width="633" alt="image" src="https://github.com/user-attachments/assets/095f1f92-7a2f-490c-a008-49e8760128b5">
 
