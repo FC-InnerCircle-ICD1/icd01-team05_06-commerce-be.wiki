@@ -19,7 +19,7 @@
 <!-- - [`업데이트 예정` 공통 처리](#) -->
 
 - [사용자 요청 흐름도 Ver.1](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5BBE%5D-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%9A%94%EC%B2%AD-%ED%9D%90%EB%A6%84%EB%8F%84-Ver.1)
-- [사용자 요청 흐름도 Ver.2](#)
+- [사용자 요청 흐름도 Ver.2](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5BBE%5D-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%9A%94%EC%B2%AD-%ED%9D%90%EB%A6%84%EB%8F%84-Ver.2)
 <!-- 줄 정리 -->
 
 - [`인프라` CI/CD Ver.1](https://github.com/FC-InnerCircle/icd01-team05_06-commerce-be/wiki/%5BBE%5D-CI-CD-Ver.1) 
